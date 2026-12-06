@@ -313,10 +313,11 @@ Status: ✅ PASS
 ---
 
 # 👨‍💻 Author
+**Assignment submission: Skand Kumar Mishra**
 
-**Chitranjan Sahu**
+This repository is maintained as an assignment submission. The project documentation and implementation should be read alongside the original reference project:
 
-M.Tech (Computer Science & Technology)
+- Reference repository: https://github.com/chitranjansahu00298-droid/mutual_fund_analysis
 
 Indian Institute of Engineering Science and Technology (IIEST), Shibpur
 
